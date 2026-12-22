@@ -1,0 +1,392 @@
+﻿FUND_ID,FUND_NAME_LATEST,INVESTMENT_TRACK,IS_PASSIVE,TRACK_SOURCE
+1,"איי. די. איי. חברה לביטוח בע""מ מסלול אג""ח ממשלות",gov_bonds,0,name_rule
+2,"אי.די.אי.-אג""ח ממשלתי 60",gov_bonds,0,name_rule
+3,"אי.די.אי.-אג""ח ממשלתי 50",bonds_with_equity,0,manual_override
+4,"כלל-אשראי ואג""ח",bonds,0,name_rule
+5,"כלל-מט""ח",foreign,0,name_rule
+6,"כלל חברה לביטוח בע""מ אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+7,כלל-כללי 2,bonds_with_equity,0,name_rule
+8,כלל-מעורב נועז,general,0,name_rule
+9,"כלל חברה לביטוח בע""מ מניות",equity,0,name_rule
+10,"אריה-אג""ח ופקדונות",bonds,0,name_rule
+11,"אריה-מט""ח",foreign,0,name_rule
+12,אריה-כללי 1 (עד 15% מניות),bonds_with_equity,0,name_rule
+13,אריה-כללי 2 (15% עד 50% מניות),bonds_with_equity,0,name_rule
+14,אריה-מעורב נועז,general,0,name_rule
+15,אריה-מניות,equity,0,name_rule
+16,"מגדל-אג""ח ופיקדונות מינימום 80%",bonds,0,name_rule
+17,"מגדל-אג""ח ופיקדונות מינימום 65%",bonds,0,name_rule
+18,"מגדל-מט""ח מינימום 50%",foreign,0,name_rule
+19,מגדל-כללי 2 ( עד 35% מניות),bonds_with_equity,0,name_rule
+20,מגדל-כללי 3 ( עד 65% מניות),general,0,manual_override
+21,מגדל-מנייתי,equity,0,name_rule
+22,"המגן-אג""ח סולידי",bonds,0,name_rule
+23,"המגן-אג""ח",bonds,0,name_rule
+24,"המגן-מט""ח",foreign,0,name_rule
+25,המגן-מעורב,general,0,name_rule
+26,המגן-מנייתי,equity,0,name_rule
+27,המגן-מנייתי מוגבר,equity,0,name_rule
+28,כלל-שקלי,money_market,0,name_rule
+29,"כלל-אג""ח חו""ל",foreign,0,name_rule
+30,"כלל-חו""ל מניות",foreign_equity,0,name_rule
+31,אריה-שקלי,money_market,0,name_rule
+34,מגדל-צמוד דולר,foreign,0,name_rule
+35,"מגדל-מט""ח מינימום 70%",foreign,0,name_rule
+36,"מגדל-אג""ח ופיקדונות 100%",bonds,0,name_rule
+37,המגן-צמוד דולר,foreign,0,name_rule
+38,"המגן-אופיקי חו""ל",foreign,0,name_rule
+39,"המגן-אג""ח קצר ופקדונות",bonds,0,name_rule
+40,"מנורה מבטחים ביטוח בע""מ שיקלי",money_market,0,name_rule
+41,"מנורה מבטחים ביטוח בע""מ כספי (שקלי)",money_market,0,name_rule
+42,"מנורה מבטחים ביטוח בע""מ אשראי ואג""ח",bonds,0,name_rule
+43,"מנורה מבטחים ביטוח בע""מ אג""ח ממשלות",gov_bonds,0,name_rule
+44,"מנורה מבטחים ביטוח בע""מ מניות",equity,0,name_rule
+45,הפניקס-מסלול השקעה מנייתי 1 (לפחות 50%),equity,0,name_rule
+46,"הפניקס-מסלול השקעה אג""ח 2 (לפחות 50%)",bonds_with_equity,0,manual_override
+47,"הפניקס אשראי ואג""ח",bonds,0,name_rule
+48,"הפניקס-מסלול השקעה מט""חי",foreign,0,name_rule
+49,"הפניקס-מסלול אג""ח-צמודי מדד",gov_bonds,0,name_rule
+50,הפניקס מסלול השקעה כללי,general,0,name_rule
+51,הדר-מנייתי,equity,0,name_rule
+52,"הדר-אג""ח (50%)",bonds,0,name_rule
+53,"הדר-אג""ח (60%)",bonds,0,name_rule
+54,"הדר-מט""ח",foreign,0,name_rule
+55,הדר-צמודי מדד,gov_bonds,0,name_rule
+56,הדר-כללי,general,0,name_rule
+57,"הכשרה חברה לביטוח בע""מ - אג""ח ממשלות",gov_bonds,0,name_rule
+58,"הכשרה חברה לביטוח בע""מ - מניות",equity,0,name_rule
+59,"הכשרה-מסלולית מט""ח",foreign,0,name_rule
+60,"הכשרה-ירדן אג""ח ממשלתיות",gov_bonds,0,name_rule
+61,הכשרה-ירדן מניות,equity,0,name_rule
+62,"הכשרה חברה לביטוח בע""מ- כללי",general,0,name_rule
+63,אליהו-שקלי קצר,money_market,0,name_rule
+64,אליהו-צמוד דולר,foreign,0,name_rule
+65,"אליהו-מדד מניות-ת""א 25",equity,0,name_rule
+68,"מגדל אג""ח ממשלות",gov_bonds,0,name_rule
+69,"מגדל מסלול אג""ח עד 10% מניות",bonds_with_equity,0,name_rule
+70,"מגדל-אג""ח ופקדונות (מינ' 65%)",bonds,0,name_rule
+71,"מגדל-מט""ח (מינ' 50%)",foreign,0,name_rule
+72,"מגדל-מט""ח (מינ' 70%)",foreign,0,name_rule
+73,מגדל-צמוד לדולר,foreign,0,name_rule
+74,"מגדל מסלול אג""ח 25% במניות",bonds_with_equity,0,name_rule
+75,מגדל-כללי 3,general,0,name_rule
+76,מגדל מסלול מניות,equity,0,name_rule
+77,"המגן-אג""ח ופקדונות",bonds,0,name_rule
+78,"המגן-אג""ח מינימום 80%",bonds,0,name_rule
+79,"המגן-אג""ח מינימום 65%",bonds,0,name_rule
+80,"המגן-מט""ח 2",foreign,0,name_rule
+81,"המגן-מט""ח ואפיקי חו""ל",foreign,0,name_rule
+82,המגן-צמוד דולר 2,foreign,0,name_rule
+83,המגן-כללי עד 35% מניות,bonds_with_equity,0,name_rule
+84,המגן-כללי עד 65% מניות,bonds_with_equity,0,name_rule
+85,המגן-מנייתי 2,equity,0,name_rule
+86,אליהו-כללי,general,0,name_rule
+87,הכשרה-ירדן כללי,general,0,name_rule
+88,הראל מסלול כללי,general,0,name_rule
+89,"הראל מסלול אשראי ואג""ח",bonds,0,name_rule
+90,"הראל מסלול אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+91,"הראל מסלול אג""ח עד 10% במניות",bonds_with_equity,0,name_rule
+92,הראל מסלול מניות,equity,0,name_rule
+93,הראל מסלול כספי (שקלי),money_market,0,name_rule
+94,הראל מדד,other,0,name_rule
+95,"הראל-מסלול מט""ח",foreign,0,name_rule
+96,"הפניקס-מסלול השקעה כללי-חו""ל",foreign,0,name_rule
+98,"איי.די.איי. מסלול אשראי ואג""ח",bonds,0,name_rule
+99,"כלל חברה לביטוח בע""מ כללי",general,0,name_rule
+100,אריה-כללי 3,general,0,name_rule
+101,"מנורה מבטחים ביטוח בע""מ מניות סחיר",equity,0,name_rule
+102,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 1",bonds,0,name_rule
+103,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 2",bonds,0,name_rule
+104,"אקסלנס אינווסט אשראי ואג""ח (עד 25% מניות)",bonds_with_equity,0,name_rule
+105,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 4",bonds_with_equity,0,manual_override
+106,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח חו""ל",foreign,0,name_rule
+107,הפניקס-אקסלנס אינווסט תיק מנוהל תעודות סל,general,0,name_rule
+108,אי.די.אי.-כללי,general,0,name_rule
+109,"כלל-חסכון בטוחה תיק מנוהל אג""ח 1",bonds,0,name_rule
+110,"כלל-חסכון בטוחה תיק מנוהל אג""ח 2",bonds,0,name_rule
+111,"כלל-חסכון בטוחה תיק מנוהל אג""ח 3",bonds_with_equity,0,manual_override
+112,"כלל-חסכון בטוחה תיק מנוהל אג""ח 5",bonds_with_equity,0,manual_override
+113,הפניקס-אקסלנס אינווסט תיק מנוהל כללי 1,equity,0,manual_override
+114,"איילון חברה לביטוח בע""מ אשראי ואג""ח",bonds,0,name_rule
+115,"איילון חברה לביטוח בע""מ מניות",equity,0,name_rule
+116,איילון- כללי,general,0,name_rule
+117,הפניקס-מסלול השקעה מנייתי 2 (לפחות 85%),equity,0,name_rule
+118,הפניקס-מסלול השקעה כללי 2,bonds_with_equity,0,name_rule
+119,"הכשרה-בסט אינווסט-פריזמה-אג""ח ממשלתית",gov_bonds,0,name_rule
+120,הכשרה-בסט אינווסט-פריזמה-מניות,equity,0,name_rule
+121,הכשרה-בסט אינווסט-פריזמה-כללי,general,0,name_rule
+122,הפניקס-מסלול כללי (גמלא),general,0,name_rule
+123,הדר-מסלול כללי (גמלא),general,0,name_rule
+124,"מנורה-אג""ח גלובלי",foreign,0,name_rule
+125,מנורה-מניות ומדדי אסיה,foreign_equity,0,name_rule
+126,מנורה-מניות ומדדי פיננסים,equity,0,name_rule
+127,"מנורה-מניות ומדדי אנרגיה, חשמל ותשתיות",equity,0,name_rule
+129,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח קצר מועד",bonds,0,name_rule
+130,הפניקס-אנרגיה אלטרנטיבית,equity,0,name_rule
+131,הפניקס-דיווידנד חברות,equity,0,name_rule
+132,כלל-חסכון בטוחה תיק מנוהל-שקלי,money_market,0,name_rule
+133,כלל-חסכון בטוחה תיק מנוהל-מדדי,general,0,name_rule
+136,כלל-חסכון בטוחה תיק מנוהל-מניות,equity,0,name_rule
+141,"הכשרה חברה לביטוח בע""מ - מנוהל באמצעות אלטשולר שחם בע""מ - אג""ח ממשלות",gov_bonds,0,name_rule
+142,"הכשרה - מנוהל באמצעות אלטשולר שחם בע""מ - מניות",equity,0,name_rule
+143,"הכשרה - אלטשולר שחם בע""מ - כללי",general,0,name_rule
+144,"הכשרה-בסט אינווסט-תמיר פישמן-אג""ח ממשלתיות",gov_bonds,0,name_rule
+145,הכשרה-בסט אינווסט-תמיר פישמן-מניות,equity,0,name_rule
+146,הכשרה-בסט אינווסט-תמיר פישמן-כללי,general,0,name_rule
+147,"הכשרה-בסט אינווסט-אייפקס-אג""ח ממשלתיות",gov_bonds,0,name_rule
+148,הכשרה-בסט אינווסט-אייפקס-מניות,equity,0,name_rule
+149,הכשרה-בסט אינווסט-אייפקס-כללי,general,0,name_rule
+150,"הכשרה-בסט אינווסט-פסגות אופק-אג""ח ממשלתיות",gov_bonds,0,name_rule
+151,הכשרה-בסט אינווסט-פסגות אופק-מניות,equity,0,name_rule
+152,הכשרה-בסט אינווסט-פסגות אופק-כללי,general,0,name_rule
+153,"הכשרה-בסט אינווסט-מיטב-אג""ח ממשלתיות",gov_bonds,0,name_rule
+154,הכשרה-בסט אינווסט-מיטב-מניות,equity,0,name_rule
+155,הכשרה-בסט אינווסט-מיטב-כללי,general,0,name_rule
+156,"הכשרה-בסט אינווסט-אג""ח ממשלתיות",gov_bonds,0,name_rule
+157,הכשרה-בסט אינווסט-מניות,equity,0,name_rule
+158,הכשרה-בסט אינווסט-כללי,general,0,name_rule
+159,איילון-יתרון פתרונות פיננסיים-כללי,general,0,name_rule
+162,"הראל מק""מ",money_market,0,name_rule
+163,"הראל מסלול חו""ל",foreign,0,name_rule
+164,"איילון חברה לביטוח בע""מ כספי (שקלי)",money_market,0,name_rule
+165,"הפניקס - סל עוקב מדד ת""א 100",equity,1,name_rule
+166,הפניקס - סל עוקב מדד תל בונד 20,bonds,1,name_rule
+167,הפניקס - סל עוקב מדד ממשלתי צמוד 2- 0,gov_bonds,1,name_rule
+168,הפניקס - סל עוקב מדד ממשלתי צמוד 2-5,gov_bonds,1,name_rule
+169,הפניקס - סל עוקב מדד ממשלתי צמוד 5-7,gov_bonds,1,name_rule
+170,הפניקס - סל עוקב מדד ממשלתי צמוד 7-10,gov_bonds,1,name_rule
+171,"הפניקס - סל עוקב מדד מק""מ",money_market,1,name_rule
+172,"הפניקס - סל עוקב מדד אג""ח לא צמוד ריבית קבועה",bonds,1,name_rule
+173,הפניקס - סל עוקב מדד דאו ג'ונס יורוסטוקס 50,foreign_equity,1,name_rule
+174,הפניקס - סל עוקב מדד S AND P 500,sp500,1,name_rule
+175,הפניקס - סל עוקב מדד MSCI שווקים מתעוררים,foreign_equity,1,name_rule
+176,"אליהו - אג""ח ממשלתי צמוד מדד",gov_bonds,0,name_rule
+177,"הראל מסלול אג""ח ממשלת ישראל",gov_bonds,0,name_rule
+178,"הראל מסלול אג""ח קונצרני",bonds,0,name_rule
+179,"הפניקס - אקסלנס אינווסט תיק מנוהל אג""ח מדינה ללא מניות",gov_bonds,0,name_rule
+180,"מנורה מבטחים ביטוח בע""מ אג""ח ממשלתי סחיר",gov_bonds,0,name_rule
+181,"מנורה מבטחים ביטוח בע""מ אג""ח ממשלת ישראל צמוד מדד",gov_bonds,0,name_rule
+182,הפניקס - סל עוקב מדד ממשלתי צמוד 5-10,gov_bonds,1,name_rule
+183,"הפניקס-סל עוקב מדד ת""א 25",equity,1,name_rule
+184,"מנורה מבטחים ביטוח בע""מ הלכה",halacha,0,name_rule
+185,מגדל מסלול הלכה,halacha,0,name_rule
+195,הראל מסלול משתתף ברווחים כספי (שקלי),money_market,0,name_rule
+196,"הראל מסלול משתתף ברווחים אשראי ואג""ח",bonds,0,name_rule
+197,הראל מסלול משתתף ברווחים מניות,equity,0,name_rule
+199,"הפניקס-סל עוקב מדד אג""ח ממשלתי ריבית קבועה 5+ שנים",gov_bonds,1,name_rule
+202,הפניקס-סל עוקב מדד JpMorgan EMBi Plus,foreign,1,name_rule
+203,הפניקס-סל עוקב מדד IBoxx $ Liquid Investment Grade,foreign,1,name_rule
+204,"הפניקס-סל עוקב ליבור דולר ארה""ב לחודש",foreign,1,name_rule
+205,"כלל חברה לביטוח בע""מ הלכה",halacha,0,name_rule
+206,אי.די.אי.- כשר,halacha,0,name_rule
+471,הפניקס לבני 50 ומטה,age_under_50,0,name_rule
+1801,איילוןמסלול בסיסי למקבלי קצבה,annuitants,0,name_rule
+1955,מגדל מסלול כספי (שקלי),money_market,0,name_rule
+2043,הפניקס-סל עוקב מדד תל בונד שקלי,bonds,1,name_rule
+2044,הפניקס-סל עוקב מדד Barclays Capital U.S. 3-7 Year,foreign,1,name_rule
+2081,הפניקס - מסלול השקעה בניהול אישי,general,0,name_rule
+2097,"הפניקס-אקסלנס אינווסט תיק מנוהל מניות חו""ל",foreign_equity,0,name_rule
+2245,"הפניקס - סל עוקב מדד אג""ח ממשלתי בריבית קבועה 2-5",gov_bonds,1,name_rule
+2251,"איילון חברה לביטוח בע""מ הלכה",halacha,0,name_rule
+3011,אריה-קרן ט',legacy_profit_sharing,0,name_rule
+3012,אריה-קרן י',legacy_profit_sharing,0,name_rule
+7011,הפניקס -קרן ט',legacy_profit_sharing,0,name_rule
+7012,הפניקס -קרן י',legacy_profit_sharing,0,name_rule
+7804,הפניקס מסלול השקעה שיטת הפניקס,general,0,name_rule
+8530,"הכשרה חברה לביטוח בע""מ - כספי (שקלי)",money_market,0,name_rule
+8568,"מסלול השקעה איילון מסלול אג""ח עד 10% מניות- מנוהל באמצעות פסגות",bonds_with_equity,0,name_rule
+8569,"מסלול השקעה איילון מסלול אג""ח - מנוהל באמצעות פסגות",bonds,0,name_rule
+8570,מסלול השקעה איילון מסלול מניות - מנוהל באמצעות פסגות,equity,0,name_rule
+8571,מסלול השקעה איילון מסלול פאסיבי כללי - מנוהל באמצעות פסגות,general,1,name_rule
+8572,"איילון חברה לביטוח בע""מ עוקבי מדדים עוקב מדדי מניות",equity,1,name_rule
+8573,מסלול השקעה איילון מסלול הלכה - מנוהל באמצעות פסגות,halacha,0,name_rule
+8592,"הראל מסלול אג""ח חו""ל",foreign,0,name_rule
+8638,מסלול השקעה איילון מסלול כללי - מנוהל באמצעות פסגות,general,0,name_rule
+8659,"מגדל מסלול אשראי ואג""ח",bonds,0,name_rule
+8660,"מגדל מסלול חו""ל",foreign,0,name_rule
+8783,אלטשולר שחם מסלול כללי,general,0,name_rule
+8785,"אלטשולר שחם מסלול אג""ח עד 15% במניות",bonds_with_equity,0,name_rule
+8786,"אלטשולר שחם מסלול אג""ח ללא מניות",bonds,0,name_rule
+8788,אלטשולר שחם מסלול מניות,equity,0,name_rule
+8834,"הכשרה חברה לביטוח בע""מ כללי פאסיבי",general,1,name_rule
+9300,"הכשרה - מנוהל באמצעות ילין לפידות ניהול תיקי השקעות בע""מ - אג""ח ממשלות",gov_bonds,0,name_rule
+9301,"הכשרה - מנוהל באמצעות ילין לפידות ניהול תיקי השקעות בע""מ - מניות",equity,0,name_rule
+9302,"הכשרה חברה לביטוח בע""מ - ילין לפידות ניהול תיקי השקעות בע""מ - כללי",general,0,name_rule
+9456,"איילון חברה לביטוח בע""מ אשראי ואג""ח עם מניות (עד 25%)",bonds_with_equity,0,name_rule
+9457,"מסלול השקעה איילון מסלול חו""ל - מנוהל באמצעות פסגות",foreign,0,name_rule
+9458,מסלול השקעה איילון מסלול כספי - מנוהל באמצעות פסגות,money_market,0,name_rule
+9534,"מנורה מבטחים ביטוח בע""מ בסיסי למקבלי קצבה",annuitants,0,name_rule
+9535,"מנורה מבטחים ביטוח בע""מ בסיסי למקבלי קצבה (2)",annuitants,0,name_rule
+9536,"מנורה מבטחים ביטוח בע""מ לבני 50 ומטה",age_under_50,0,name_rule
+9537,"מנורה מבטחים ביטוח בע""מ לבני 50-60",age_50_60,0,name_rule
+9544,"מנורה מבטחים ביטוח בע""מ לבני 60 ומעלה",age_60_plus,0,name_rule
+9554,הפניקס עוקב מדד s&p 500,sp500,1,name_rule
+9556,"הפניקס מסלול פאסיבי - מדדי אג""ח חו""ל",foreign,1,name_rule
+9561,הראל מסלול פאסיבי - כללי,general,1,name_rule
+9562,הראל מסלול לבני 50 ומטה,age_under_50,0,name_rule
+9563,הראל מסלול לבני 50 עד 60,age_50_60,0,name_rule
+9564,הראל מסלול לבני 60 ומעלה,age_60_plus,0,name_rule
+9565,הראל מסלול בסיסי למקבלי קצבה,annuitants,0,name_rule
+9566,"הראל מסלול אג""ח עד 20% במניות למקבלי קצבה",bonds_with_equity,0,name_rule
+9577,הפניקס מסלול פאסיבי - מדדי מניות,equity,1,name_rule
+9578,"הפניקס מסלול פאסיבי - מדדי אג""ח",bonds,1,name_rule
+9579,הפניקס מניות,equity,0,name_rule
+9585,"הפניקס אשראי אג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+9586,הפניקס הלכה,halacha,0,name_rule
+9587,הפניקס בסיסי למקבלי קצבה,annuitants,0,name_rule
+9588,"הפניקס מסלול השקעה מתמחה אג""ח למקבלי קצבה",bonds,0,name_rule
+9589,"הפניקס מסלול השקעה מתמחה משולב אג""ח עד 25% מניות למקבלי קצבה",bonds_with_equity,0,name_rule
+9590,הפניקס מסלול השקעה מתמחה מניות למקבלי קצבה,equity,0,name_rule
+9591,הפניקס הלכה למקבלי קצבה,halacha,0,name_rule
+9592,הפניקס כספי (שקלי),money_market,0,name_rule
+9593,הפניקס לבני 50 עד 60,age_50_60,0,name_rule
+9594,הפניקס לבני 60 ומעלה,age_60_plus,0,name_rule
+9599,מגדל מסלול לבני 50 ומטה,age_under_50,0,name_rule
+9600,הפניקס-אקסלנס אינווסט מסלול כללי,general,0,name_rule
+9601,אקסלנס אינווסט מניות,equity,0,name_rule
+9602,אקסלנס אינווסט הלכה,halacha,0,name_rule
+9603,אקסלנס אינווסט כספי (שקלי),money_market,0,name_rule
+9604,מגדל מסלול לבני 50 עד 60,age_50_60,0,name_rule
+9606,מגדל מסלול בסיסי למקבלי קצבה,annuitants,0,name_rule
+9629,"הכשרה חברה לביטוח בע""מ מסלול לבני 50 ומטה",age_under_50,0,name_rule
+9630,"הכשרה חברה לביטוח בע""מ מסלול לבני 50-60",age_50_60,0,name_rule
+9631,"הכשרה חברה לביטוח בע""מ לבני 60 ומעלה",age_60_plus,0,name_rule
+9632,"הכשרה חברה לביטוח בע""מ -כהלכה",halacha,0,name_rule
+9636,איילון מסלול לבני 50 ומטה,age_under_50,0,name_rule
+9659,"כלל חברה לביטוח בע""מ מסלול לבני 50 ומטה",age_under_50,0,name_rule
+9660,"כלל חברה לביטוח בע""מ מסלול לבני 50 עד 60",age_50_60,0,name_rule
+9661,"כלל חברה לביטוח בע""מ מסלול לבני 60 ומעלה",age_60_plus,0,name_rule
+9667,"איי. די. איי. חברה לביטוח בע""מ מסלול לבני 50 ומטה",age_under_50,0,name_rule
+9670,איילון מסלול לבני 50 עד 60,age_50_60,0,name_rule
+9671,איילון מסלול לבני 60 ומעלה,age_60_plus,0,name_rule
+9719,"הכשרה חברה לביטוח בע""מ - מנוהל באמצעות מיטב ניהול תיקים בע""מ - כללי",general,0,name_rule
+9720,"הכשרה מנוהל באמצעות מיטב ניהול תיקים בע""מ - מניות",equity,0,name_rule
+9721,"הכשרה - מנוהל באמצעות מיטב ניהול תיקים בע""מ - אג""ח ממשלות",gov_bonds,0,name_rule
+9729,מגדל מסלול לבני 60 ומעלה,age_60_plus,0,name_rule
+9767,"כלל חברה לביטוח בע""מ מסלול בסיסי למקבלי קצבה",annuitants,0,name_rule
+9888,"הכשרה חברה לביטוח בע""מ מסלול בסיסי למקבלי קצבה",annuitants,0,name_rule
+11341,"כלל חברה לביטוח בע""מ מסלול לבני 50 ומטה פוליסות לפני 2004",age_under_50,0,name_rule
+11348,"כלל חברה לביטוח בע""מ מסלול לבני 50-60 פוליסות לפני 2004",age_50_60,0,name_rule
+11349,"כלל חברה לביטוח בע""מ מסלול לבני 60 ומעלה פוליסות לפני 2004",age_60_plus,0,name_rule
+11350,"כלל חברה לביטוח בע""מ מסלול בסיסי למקבלי קצבה פוליסות לפני 2004",annuitants,0,name_rule
+11400,"הראל חברה לביטוח בע""מ מסלול לגילאי עד 50",age_under_50,0,name_rule
+11401,הראל מסלול לגילאי 50 עד 60,age_50_60,0,name_rule
+11402,הראל מסלול לגילאי 60 ומעלה,age_60_plus,0,name_rule
+11403,הראל מסלול משתתף ברווחים בסיסי למקבלי קצבה,annuitants,0,name_rule
+11404,"הראל מסלול אג""ח עד 20% במניות למקבלי קצבה",bonds_with_equity,0,name_rule
+12089,הפניקס - מסלול השקעה פאסיבי למבוטחים בני 50 ומטה,age_under_50,1,name_rule
+12090,הפניקס - מסלול השקעה פאסיבי לבני 50 עד 60,age_50_60,1,name_rule
+12091,הפניקס - מסלול השקעה פאסיבי לבני 60 ומעלה,age_60_plus,1,name_rule
+12092,הפניקס עוקב מדדים גמיש,general,1,name_rule
+12881,"הפניקס אג""ח סחיר",bonds,0,name_rule
+12882,הפניקס מניות סחיר,equity,0,name_rule
+12895,איי. די. איי. מסלול מניות,equity,0,name_rule
+12900,"איילון חברה לביטוח בע""מ מניות סחיר",equity,0,name_rule
+12936,"הכשרה - מנוהל באמצעות מור בית השקעות ניהול תיקים בע""מ - אג""ח ממשלות",gov_bonds,0,name_rule
+12937,"הכשרה- מור בית השקעות ניהול תיקים בע""מ- כללי",general,0,name_rule
+12938,"הכשרה מנוהל באמצעות מור בית השקעות ניהול תיקים בע""מ - מניות",equity,0,name_rule
+12981,"הראל מסלול הוני ללא אג""ח",equity,0,name_rule
+13029,"מנורה מבטחים ביטוח בע""מ אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+13244,"כלל חברה לביטוח בע""מ כספי (שקלי)",money_market,0,name_rule
+13346,"כלל חברה לביטוח בע""מ עוקב מדד s&p 500",sp500,1,name_rule
+13433,הראל מסלול מחקה מדד ממשלתי שקלי ריבית קבועה,gov_bonds,1,name_rule
+13434,הראל מסלול עוקב מדד S&P 500,sp500,1,name_rule
+13435,הראל מסלול מחקה מדד ממשלתי צמוד 5-10,gov_bonds,1,name_rule
+13436,"הראל מסלול עוקב מדדי אג""ח",bonds,1,name_rule
+13437,הראל מסלול מחקה מדד תל אביב 35,equity,1,name_rule
+13498,"הכשרה- אנליסט ניהול תיקי השקעות בע""מ- כללי",general,0,name_rule
+13499,"הכשרה חברה לביטוח בע""מ - מנוהל באמצעות אנליסט ניהול תיקי השקעות בע""מ - אג""ח ממשלות",gov_bonds,0,name_rule
+13500,"הכשרה - מנוהל באמצעות אנליסט ניהול תיקי השקעות בע""מ - מניות",equity,0,name_rule
+13625,מגדל מסלול עוקב מדד s&p 500,sp500,1,name_rule
+13644,הפניקס BlackRock כללי,general,0,name_rule
+13645,הפניקס BlackRock מניות,equity,0,name_rule
+13719,מנורה מבטחים ביטוח בסיסי למקבלי קצבה (משת),annuitants,0,name_rule
+13720,"מנורה מבטחים ביטוח בע""מ בסיסי למקבלי קצבה (2) (משת)",annuitants,0,name_rule
+13721,"מנורה מבטחים ביטוח בע""מ לבני 50 ומטה (משת)",age_under_50,0,name_rule
+13722,"מנורה מבטחים ביטוח בע""מ לבני 50-60 (משת)",age_50_60,0,name_rule
+13723,"מנורה מבטחים ביטוח בע""מ לבני 60 ומעלה (משת)",age_60_plus,0,name_rule
+14011,כלל-קרן ט',legacy_profit_sharing,0,name_rule
+14012,כלל-קרן י',legacy_profit_sharing,0,name_rule
+14168,"איילון חברה לביטוח בע""מ עוקב מדדים - גמיש",general,1,name_rule
+14169,"איילון חברה לביטוח בע""מ עוקבי מדדים עוקב מדד s&p 500",sp500,1,name_rule
+14210,הראל מסלול משולב סחיר,general,0,name_rule
+14211,הראל מסלול קיימות,equity,0,manual_override
+14239,מגדל מסלול משולב סחיר,general,0,name_rule
+14240,מגדל מסלול עוקב מדדים - גמיש,general,1,name_rule
+14246,"כלל חברה לביטוח בע""מ משולב סחיר",general,0,name_rule
+14247,"כלל חברה לביטוח בע""מ עוקב מדדים - גמיש",general,1,name_rule
+14290,הפניקס משולב סחיר,general,0,name_rule
+14291,הפניקס עוקב מדדים גמיש,general,1,name_rule
+14306,"איילון חברה לביטוח בע""מ משולב סחיר",general,0,name_rule
+14313,"מנורה מבטחים ביטוח בע""מ משולב סחיר",general,0,name_rule
+14314,"מנורה מבטחים ביטוח בע""מ עוקב מדדים גמיש",general,1,name_rule
+14315,"מנורה מבטחים ביטוח בע""מ עוקב מדדי מניות",equity,1,name_rule
+14316,"מנורה מבטחים ביטוח בע""מ עוקב מדד S&P500",sp500,1,name_rule
+14318,"הכשרה חברה לביטוח בע""מ - משולב סחיר",general,0,name_rule
+14385,"מנורה מבטחים ביטוח בע""מ עוקב מדדים גמיש (משת)",general,1,name_rule
+14386,"מנורה מבטחים ביטוח בע""מ משולב סחיר (משת)",general,0,name_rule
+14406,"הכשרה חברה לביטוח בע""מ - עוקב מדדים גמיש",general,1,name_rule
+14414,הראל מסלול עוקב מדדים גמיש,general,1,name_rule
+14425,"הכשרה חברה לביטוח בע""מ - אשראי ואג""ח",bonds,0,name_rule
+14663,"הפניקס BlackRock אשראי ואג""ח",bonds,0,name_rule
+14675,"מנורה מבטחים ביטוח בע""מ קיימות",equity,0,manual_override
+14688,"כלל חברה לביטוח בע""מ כללי פאסיבי",general,1,name_rule
+14796,"כלל חברה לביטוח בע""מ עוקב מדדי מניות",equity,1,name_rule
+14828,"מנורה מבטחים ביטוח בע""מ עוקב מדדי אג""ח",bonds,1,name_rule
+14916,"הפניקס עוקב מדדי אג""ח",bonds,1,name_rule
+14925,מגדל מסלול עוקב מדדי מניות,equity,1,name_rule
+14926,"מגדל מסלול אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+15029,הראל מסלול עוקב מדדי מניות,equity,1,name_rule
+15060,מגדל-מנוהל מגדל שוקי הון-מסלול עוקב מדדי מניות,equity,1,name_rule
+15062,מגדל מנוהל עי מגדל שוקי הון עוקב מדד s&p 500,sp500,1,name_rule
+15108,"הכשרה חברה לביטוח בע""מ - עוקב מדד 500 S&P",sp500,1,name_rule
+15206,הפניקס שריעה,equity,0,manual_override
+15207,הפניקס עוקב מדדי מניות,equity,1,name_rule
+15229,"כלל חברה לביטוח בע""מ State Street מניות",equity,0,name_rule
+15230,"כלל חברה לביטוח בע""מ State Street אשראי ואג""ח",bonds,0,name_rule
+15231,"כלל חברה לביטוח בע""מ State Street כללי",general,0,name_rule
+15275,"הפניקס עוקב מדדים עוקב מדדים אג""ח עם מניות (עד 25% מניות)",bonds_with_equity,1,name_rule
+15316,"הראל מסלול עוקב מדדים- אג""ח עם מניות (עד 25% מניות)",bonds_with_equity,1,name_rule
+15317,הראל מסלול הלכה,halacha,0,name_rule
+15318,"הראל מסלול אג""ח סחיר",bonds,0,name_rule
+15319,הראל מסלול מניות סחיר,equity,0,name_rule
+15320,"הראל מסלול סחיר- אג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+15338,הראל fidelity מסלול מניות,equity,0,name_rule
+15339,הראל fidelity מסלול כללי,general,0,name_rule
+15373,"הכשרה חברה לביטוח בע""מ - אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
+15401,"איילון חברה לביטוח בע""מ עוקב מדדי אג""ח",bonds,1,name_rule
+15402,"איילון חברה לביטוח בע""מ אג""ח ממשלתי סחיר",gov_bonds,0,name_rule
+15412,"הפניקס Apollo אשראי ואג""ח",bonds,0,name_rule
+15442,"כלל חברה לביטוח בע""מ אג""ח סחיר",bonds,0,name_rule
+15443,"כלל חברה לביטוח בע""מ מניות סחיר",equity,0,name_rule
+15463,מגדל מסלול מניות סחיר,equity,0,name_rule
+15464,"מגדל עוקב מדדי אג""ח",bonds,1,name_rule
+15530,הפניקס עוקב מדדי מניות,equity,1,name_rule
+15691,מגדל Goldman Sachs מסלול כללי,general,0,name_rule
+15692,מגדל Goldman Sachs מסלול מניות,equity,0,name_rule
+15779,"איי. די. איי. חברה לביטוח בע""מ עוקבי מדדים עוקב מדד s&p 500",sp500,1,name_rule
+15825,"הכשרה חברה לביטוח בע""מ- מניות סחיר",equity,0,name_rule
+15826,"הכשרה חברה לביטוח בע""מ- עוקב מדדי מניות",equity,1,name_rule
+17010,מגדל-קרן ח',legacy_profit_sharing,0,name_rule
+17011,מגדל-קרן ט',legacy_profit_sharing,0,name_rule
+17012,מגדל-קרן י',legacy_profit_sharing,0,name_rule
+17013,מגדל - כללי,general,0,name_rule
+18011,מנורה-קרן ט',legacy_profit_sharing,0,name_rule
+18012,מנורה-קרן י',legacy_profit_sharing,0,name_rule
+18013,מנורה-קרן י' חדשה,legacy_profit_sharing,0,name_rule
+24011,הפניקס הישראלי-קרן ט',legacy_profit_sharing,0,name_rule
+24012,הפניקס הישראלי-קרן י',legacy_profit_sharing,0,name_rule
+29011,אליהו-קרן ט',legacy_profit_sharing,0,name_rule
+29012,אליהו-קרן י',legacy_profit_sharing,0,name_rule
+33011,המגן-קרן ט',legacy_profit_sharing,0,name_rule
+33012,המגן-קרן י',legacy_profit_sharing,0,name_rule
+33013,המגן-קרן י' חדשה,legacy_profit_sharing,0,name_rule
+35011,"הכשרה חברה לביטוח בע""מ - קרן ט'",legacy_profit_sharing,0,name_rule
+35012,"הכשרה חברה לביטוח בע""מ - קרן י'",legacy_profit_sharing,0,name_rule
+46011,איילון-קרן ט',legacy_profit_sharing,0,name_rule
+46012,איילון-קרן י',legacy_profit_sharing,0,name_rule
+46013,איילון-קרן י' חדשה,legacy_profit_sharing,0,name_rule
+259010,הראל-קרן ח',legacy_profit_sharing,0,name_rule
+259011,הראל-קרן ט',legacy_profit_sharing,0,name_rule
+259012,הראל-קרן י',legacy_profit_sharing,0,name_rule
+259013,הראל-קרן י' חדשה,legacy_profit_sharing,0,name_rule
