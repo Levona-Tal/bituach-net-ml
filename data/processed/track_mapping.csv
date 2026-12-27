@@ -1,7 +1,7 @@
 ﻿FUND_ID,FUND_NAME_LATEST,INVESTMENT_TRACK,IS_PASSIVE,TRACK_SOURCE
 1,"איי. די. איי. חברה לביטוח בע""מ מסלול אג""ח ממשלות",gov_bonds,0,name_rule
 2,"אי.די.אי.-אג""ח ממשלתי 60",gov_bonds,0,name_rule
-3,"אי.די.אי.-אג""ח ממשלתי 50",bonds_with_equity,0,manual_override
+3,"אי.די.אי.-אג""ח ממשלתי 50",gov_bonds,0,name_rule
 4,"כלל-אשראי ואג""ח",bonds,0,name_rule
 5,"כלל-מט""ח",foreign,0,name_rule
 6,"כלל חברה לביטוח בע""מ אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,0,name_rule
@@ -18,7 +18,7 @@
 17,"מגדל-אג""ח ופיקדונות מינימום 65%",bonds,0,name_rule
 18,"מגדל-מט""ח מינימום 50%",foreign,0,name_rule
 19,מגדל-כללי 2 ( עד 35% מניות),bonds_with_equity,0,name_rule
-20,מגדל-כללי 3 ( עד 65% מניות),general,0,manual_override
+20,מגדל-כללי 3 ( עד 65% מניות),bonds_with_equity,0,name_rule
 21,מגדל-מנייתי,equity,0,name_rule
 22,"המגן-אג""ח סולידי",bonds,0,name_rule
 23,"המגן-אג""ח",bonds,0,name_rule
@@ -42,7 +42,7 @@
 43,"מנורה מבטחים ביטוח בע""מ אג""ח ממשלות",gov_bonds,0,name_rule
 44,"מנורה מבטחים ביטוח בע""מ מניות",equity,0,name_rule
 45,הפניקס-מסלול השקעה מנייתי 1 (לפחות 50%),equity,0,name_rule
-46,"הפניקס-מסלול השקעה אג""ח 2 (לפחות 50%)",bonds_with_equity,0,manual_override
+46,"הפניקס-מסלול השקעה אג""ח 2 (לפחות 50%)",bonds,0,name_rule
 47,"הפניקס אשראי ואג""ח",bonds,0,name_rule
 48,"הפניקס-מסלול השקעה מט""חי",foreign,0,name_rule
 49,"הפניקס-מסלול אג""ח-צמודי מדד",gov_bonds,0,name_rule
@@ -98,15 +98,15 @@
 102,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 1",bonds,0,name_rule
 103,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 2",bonds,0,name_rule
 104,"אקסלנס אינווסט אשראי ואג""ח (עד 25% מניות)",bonds_with_equity,0,name_rule
-105,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 4",bonds_with_equity,0,manual_override
+105,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 4",bonds,0,name_rule
 106,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח חו""ל",foreign,0,name_rule
 107,הפניקס-אקסלנס אינווסט תיק מנוהל תעודות סל,general,0,name_rule
 108,אי.די.אי.-כללי,general,0,name_rule
 109,"כלל-חסכון בטוחה תיק מנוהל אג""ח 1",bonds,0,name_rule
 110,"כלל-חסכון בטוחה תיק מנוהל אג""ח 2",bonds,0,name_rule
-111,"כלל-חסכון בטוחה תיק מנוהל אג""ח 3",bonds_with_equity,0,manual_override
-112,"כלל-חסכון בטוחה תיק מנוהל אג""ח 5",bonds_with_equity,0,manual_override
-113,הפניקס-אקסלנס אינווסט תיק מנוהל כללי 1,equity,0,manual_override
+111,"כלל-חסכון בטוחה תיק מנוהל אג""ח 3",bonds,0,name_rule
+112,"כלל-חסכון בטוחה תיק מנוהל אג""ח 5",bonds,0,name_rule
+113,הפניקס-אקסלנס אינווסט תיק מנוהל כללי 1,bonds_with_equity,0,name_rule
 114,"איילון חברה לביטוח בע""מ אשראי ואג""ח",bonds,0,name_rule
 115,"איילון חברה לביטוח בע""מ מניות",equity,0,name_rule
 116,איילון- כללי,general,0,name_rule
@@ -310,7 +310,7 @@
 14168,"איילון חברה לביטוח בע""מ עוקב מדדים - גמיש",general,1,name_rule
 14169,"איילון חברה לביטוח בע""מ עוקבי מדדים עוקב מדד s&p 500",sp500,1,name_rule
 14210,הראל מסלול משולב סחיר,general,0,name_rule
-14211,הראל מסלול קיימות,equity,0,manual_override
+14211,הראל מסלול קיימות,general,0,name_rule
 14239,מגדל מסלול משולב סחיר,general,0,name_rule
 14240,מגדל מסלול עוקב מדדים - גמיש,general,1,name_rule
 14246,"כלל חברה לביטוח בע""מ משולב סחיר",general,0,name_rule
@@ -329,7 +329,7 @@
 14414,הראל מסלול עוקב מדדים גמיש,general,1,name_rule
 14425,"הכשרה חברה לביטוח בע""מ - אשראי ואג""ח",bonds,0,name_rule
 14663,"הפניקס BlackRock אשראי ואג""ח",bonds,0,name_rule
-14675,"מנורה מבטחים ביטוח בע""מ קיימות",equity,0,manual_override
+14675,"מנורה מבטחים ביטוח בע""מ קיימות",general,0,name_rule
 14688,"כלל חברה לביטוח בע""מ כללי פאסיבי",general,1,name_rule
 14796,"כלל חברה לביטוח בע""מ עוקב מדדי מניות",equity,1,name_rule
 14828,"מנורה מבטחים ביטוח בע""מ עוקב מדדי אג""ח",bonds,1,name_rule
@@ -340,7 +340,7 @@
 15060,מגדל-מנוהל מגדל שוקי הון-מסלול עוקב מדדי מניות,equity,1,name_rule
 15062,מגדל מנוהל עי מגדל שוקי הון עוקב מדד s&p 500,sp500,1,name_rule
 15108,"הכשרה חברה לביטוח בע""מ - עוקב מדד 500 S&P",sp500,1,name_rule
-15206,הפניקס שריעה,equity,0,manual_override
+15206,הפניקס שריעה,halacha,0,name_rule
 15207,הפניקס עוקב מדדי מניות,equity,1,name_rule
 15229,"כלל חברה לביטוח בע""מ State Street מניות",equity,0,name_rule
 15230,"כלל חברה לביטוח בע""מ State Street אשראי ואג""ח",bonds,0,name_rule
