@@ -34,8 +34,9 @@ EXPOSURE_RANGE = (-50, 150)     # % of assets outside this range -> NaN (tiny-as
 MIN_PEERS = 4                   # min. funds in a track-year for its median to be meaningful
 USE_PARTIAL_LAST_YEAR = False   # True: also use the incomplete last year (2026) as a target year
 FIRST_FEATURE_YEAR = 2010       # exposures are 100% missing before 2010
-TRAIN_END, VAL_END = 2019, 2021 # feature years: train <= 2019, val 2020-2021, test >= 2022
-
+TRAIN_END = 2018                # train: feature years 2010-2018
+GAP_YEARS = [2019]              # left out: its labels (2020 returns) overlap the test period
+TEST_START = 2020               # test: feature years 2020 onward
 EXPOSURES = {
     "STOCK_MARKET_EXPOSURE": "STOCK_EXPOSURE_PCT",
     "FOREIGN_EXPOSURE": "FOREIGN_EXPOSURE_PCT",
@@ -344,12 +345,14 @@ def build_target(annual, months_per_year, min_peers=MIN_PEERS,
 # 6. Filtering and chronological split
 # --------------------------------------------------------------------------
 def filter_and_split(data, first_year=FIRST_FEATURE_YEAR,
-                     train_end=TRAIN_END, val_end=VAL_END):
-    """Keep full feature years from first_year on, drop 'other', add SPLIT."""
+                     train_end=TRAIN_END, gap_years=GAP_YEARS, test_start=TEST_START):
+    """Keep full feature years from first_year on, drop 'other', add SPLIT
+    (train / gap / test). Gap rows stay in the file but are not used by the models."""
     final = data[(data["YEAR"] >= first_year) & data["FULL_YEAR"] &
                  (data["INVESTMENT_TRACK"] != "other")].copy()
-    final["SPLIT"] = np.select([final["YEAR"] <= train_end, final["YEAR"] <= val_end],
-                               ["train", "val"], "test")
+    final["SPLIT"] = np.select(
+        [final["YEAR"] <= train_end, final["YEAR"].isin(gap_years), final["YEAR"] >= test_start],
+        ["train", "gap", "test"], "unused")
     return final
 
 
