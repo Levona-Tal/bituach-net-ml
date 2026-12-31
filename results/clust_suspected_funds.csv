@@ -1,0 +1,10 @@
+FUND_ID,INVESTMENT_TRACK,TIER,TRACK_BY_COMPOSITION,TIER_BY_COMPOSITION,CL_k-means,CL_GMM,CL_Hierarchical,GMM_MAXP
+3,gov_bonds,low,bonds_with_equity,medium,medium,high,medium,0.5352929930635582
+20,bonds_with_equity,medium,general,medium,high,high,high,0.9937447069318865
+46,bonds,low,bonds_with_equity,medium,medium,high,medium,0.9211499080455784
+105,bonds,low,bonds_with_equity,medium,medium,high,high,0.9927209297494193
+111,bonds,low,bonds_with_equity,medium,medium,high,medium,0.8631240930452854
+112,bonds,low,bonds_with_equity,medium,high,high,high,0.9981167392642201
+113,bonds_with_equity,medium,equity,high,high,high,high,0.999818284864039
+14211,general,medium,equity,high,high,high,high,0.9999989836294358
+14675,general,medium,equity,high,high,high,high,0.9999983043076062

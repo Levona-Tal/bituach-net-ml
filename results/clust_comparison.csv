@@ -1,0 +1,4 @@
+,silhouette_k3,ARI_tier_k3,ARI_category_k3,ARI_category_k2
+k-means,0.3933,0.1517,0.1055,0.0937
+GMM,0.3801,0.0772,0.0974,0.101
+Hierarchical,0.3252,0.1977,0.1471,0.0976

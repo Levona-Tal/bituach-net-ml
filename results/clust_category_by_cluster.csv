@@ -1,0 +1,16 @@
+INVESTMENT_TRACK,tier,low,medium,high,match_%
+age_50_60,medium,0,11,0,100.0
+age_60_plus,medium,11,0,0,0.0
+age_under_50,medium,0,11,1,91.66666666666667
+annuitants,medium,9,3,0,25.0
+bonds,low,23,5,3,74.19354838709677
+bonds_with_equity,medium,14,2,2,11.11111111111111
+equity,high,0,14,21,60.0
+foreign,low,0,9,10,0.0
+foreign_equity,high,0,0,4,100.0
+general,medium,4,28,12,63.63636363636363
+gov_bonds,low,20,3,1,83.33333333333333
+halacha,medium,2,4,2,50.0
+legacy_profit_sharing,medium,3,18,0,85.71428571428571
+money_market,low,15,0,0,100.0
+sp500,high,0,5,1,16.666666666666668

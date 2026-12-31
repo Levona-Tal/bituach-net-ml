@@ -1,0 +1,111 @@
+FUND_ID,FUND_NAME,INVESTMENT_TRACK,TIER,CL_k-means,CL_GMM,CL_Hierarchical,GMM_MAXP
+142,"הכשרה - מנוהל באמצעות אלטשולר שחם בע""מ - מניות",equity,high,medium,high,high,0.9987034209213972
+9301,"הכשרה - מנוהל באמצעות ילין לפידות ניהול תיקי השקעות בע""מ - מניות",equity,high,medium,high,high,0.9903168928959094
+9579,הפניקס מניות,equity,high,medium,high,high,0.9975647848833332
+9590,הפניקס מסלול השקעה מתמחה מניות למקבלי קצבה,equity,high,medium,high,high,0.9977151764669959
+9601,אקסלנס אינווסט מניות,equity,high,medium,high,high,0.9976018690212828
+9720,"הכשרה מנוהל באמצעות מיטב ניהול תיקים בע""מ - מניות",equity,high,medium,high,high,0.9927230188928902
+12882,הפניקס מניות סחיר,equity,high,medium,high,high,0.9824813640092687
+12895,איי. די. איי. מסלול מניות,equity,high,medium,high,high,0.9624095968655717
+12900,"איילון חברה לביטוח בע""מ מניות סחיר",equity,high,medium,high,high,0.9982947380118733
+12938,"הכשרה מנוהל באמצעות מור בית השקעות ניהול תיקים בע""מ - מניות",equity,high,medium,high,high,0.9977724729695538
+12981,"הראל מסלול הוני ללא אג""ח",equity,high,medium,high,medium,0.8166205177210738
+13500,"הכשרה - מנוהל באמצעות אנליסט ניהול תיקי השקעות בע""מ - מניות",equity,high,medium,high,high,0.9961175565440247
+13645,הפניקס BlackRock מניות,equity,high,medium,high,high,0.9915336242015084
+14315,"מנורה מבטחים ביטוח בע""מ עוקב מדדי מניות",equity,high,medium,high,high,0.9952607317686307
+174,הפניקס - סל עוקב מדד S AND P 500,sp500,high,medium,high,high,0.9963070171299766
+9554,הפניקס עוקב מדד s&p 500,sp500,high,medium,high,high,0.9940484310946647
+13346,"כלל חברה לביטוח בע""מ עוקב מדד s&p 500",sp500,high,medium,high,high,0.9730237334728942
+13434,הראל מסלול עוקב מדד S&P 500,sp500,high,medium,high,high,0.9683754488467822
+13625,מגדל מסלול עוקב מדד s&p 500,sp500,high,medium,high,high,0.9727434770603309
+46,"הפניקס-מסלול השקעה אג""ח 2 (לפחות 50%)",bonds,low,medium,high,medium,0.9211499080455784
+105,"הפניקס-אקסלנס אינווסט תיק מנוהל אג""ח 4",bonds,low,medium,high,high,0.9927209297494193
+110,"כלל-חסכון בטוחה תיק מנוהל אג""ח 2",bonds,low,medium,medium,medium,0.6371696000917938
+111,"כלל-חסכון בטוחה תיק מנוהל אג""ח 3",bonds,low,medium,high,medium,0.8631240930452854
+112,"כלל-חסכון בטוחה תיק מנוהל אג""ח 5",bonds,low,high,high,high,0.9981167392642201
+166,הפניקס - סל עוקב מדד תל בונד 20,bonds,low,medium,high,low,0.5646351925780634
+12881,"הפניקס אג""ח סחיר",bonds,low,high,high,high,0.9931196167283171
+13436,"הראל מסלול עוקב מדדי אג""ח",bonds,low,high,high,high,0.9999758798117242
+5,"כלל-מט""ח",foreign,low,high,high,high,0.9854861920153493
+18,"מגדל-מט""ח מינימום 50%",foreign,low,medium,medium,low,0.8709490662639037
+29,"כלל-אג""ח חו""ל",foreign,low,high,high,high,0.9987944800332863
+34,מגדל-צמוד דולר,foreign,low,high,high,high,0.9992195104235781
+35,"מגדל-מט""ח מינימום 70%",foreign,low,medium,medium,medium,0.5304622410566036
+64,אליהו-צמוד דולר,foreign,low,high,high,high,0.9993211939234059
+71,"מגדל-מט""ח (מינ' 50%)",foreign,low,medium,medium,low,0.8381936690835714
+72,"מגדל-מט""ח (מינ' 70%)",foreign,low,medium,high,medium,0.6233505986450453
+73,מגדל-צמוד לדולר,foreign,low,high,high,high,0.9991506804450307
+95,"הראל-מסלול מט""ח",foreign,low,high,high,high,0.9971182195825349
+163,"הראל מסלול חו""ל",foreign,low,medium,high,medium,0.9472274418154255
+202,הפניקס-סל עוקב מדד JpMorgan EMBi Plus,foreign,low,high,high,high,0.9997387052424658
+203,הפניקס-סל עוקב מדד IBoxx $ Liquid Investment Grade,foreign,low,high,high,high,0.9907905426823254
+204,"הפניקס-סל עוקב ליבור דולר ארה""ב לחודש",foreign,low,high,high,high,0.9844777697713973
+2044,הפניקס-סל עוקב מדד Barclays Capital U.S. 3-7 Year,foreign,low,high,high,high,0.989127685130708
+8592,"הראל מסלול אג""ח חו""ל",foreign,low,medium,high,medium,0.7861223231010506
+8660,"מגדל מסלול חו""ל",foreign,low,medium,high,medium,0.7552396318367889
+9457,"מסלול השקעה איילון מסלול חו""ל - מנוהל באמצעות פסגות",foreign,low,medium,high,medium,0.536346308179456
+9556,"הפניקס מסלול פאסיבי - מדדי אג""ח חו""ל",foreign,low,medium,high,medium,0.8671848133606457
+3,"אי.די.אי.-אג""ח ממשלתי 50",gov_bonds,low,medium,high,medium,0.5352929930635582
+43,"מנורה מבטחים ביטוח בע""מ אג""ח ממשלות",gov_bonds,low,high,high,high,0.9568555916693483
+182,הפניקס - סל עוקב מדד ממשלתי צמוד 5-10,gov_bonds,low,medium,high,medium,0.6594073814507905
+199,"הפניקס-סל עוקב מדד אג""ח ממשלתי ריבית קבועה 5+ שנים",gov_bonds,low,medium,high,medium,0.8279497022959857
+9544,"מנורה מבטחים ביטוח בע""מ לבני 60 ומעלה",age_60_plus,medium,low,medium,low,0.9687312588761434
+9564,הראל מסלול לבני 60 ומעלה,age_60_plus,medium,low,medium,low,0.9821978819593461
+9594,הפניקס לבני 60 ומעלה,age_60_plus,medium,low,medium,low,0.9541479152273638
+9631,"הכשרה חברה לביטוח בע""מ לבני 60 ומעלה",age_60_plus,medium,low,medium,low,0.9467998690419436
+9661,"כלל חברה לביטוח בע""מ מסלול לבני 60 ומעלה",age_60_plus,medium,low,medium,low,0.949001658709155
+9671,איילון מסלול לבני 60 ומעלה,age_60_plus,medium,low,medium,low,0.9744422141505994
+9729,מגדל מסלול לבני 60 ומעלה,age_60_plus,medium,low,medium,low,0.9623040555816889
+11349,"כלל חברה לביטוח בע""מ מסלול לבני 60 ומעלה פוליסות לפני 2004",age_60_plus,medium,low,medium,low,0.9540731134637209
+11402,הראל מסלול לגילאי 60 ומעלה,age_60_plus,medium,low,medium,low,0.9828320070962288
+12091,הפניקס - מסלול השקעה פאסיבי לבני 60 ומעלה,age_60_plus,medium,low,medium,low,0.6837187126781322
+13723,"מנורה מבטחים ביטוח בע""מ לבני 60 ומעלה (משת)",age_60_plus,medium,low,medium,low,0.9905371468064292
+12089,הפניקס - מסלול השקעה פאסיבי למבוטחים בני 50 ומטה,age_under_50,medium,high,high,high,0.9952770481455079
+1801,איילוןמסלול בסיסי למקבלי קצבה,annuitants,medium,low,medium,low,0.8654406298723816
+9534,"מנורה מבטחים ביטוח בע""מ בסיסי למקבלי קצבה",annuitants,medium,low,medium,low,0.988426205515237
+9535,"מנורה מבטחים ביטוח בע""מ בסיסי למקבלי קצבה (2)",annuitants,medium,low,medium,low,0.9725468165768347
+9587,הפניקס בסיסי למקבלי קצבה,annuitants,medium,low,medium,low,0.9876456414715828
+9606,מגדל מסלול בסיסי למקבלי קצבה,annuitants,medium,low,medium,low,0.9878807857252246
+9767,"כלל חברה לביטוח בע""מ מסלול בסיסי למקבלי קצבה",annuitants,medium,low,medium,low,0.9247505090233391
+9888,"הכשרה חברה לביטוח בע""מ מסלול בסיסי למקבלי קצבה",annuitants,medium,low,medium,low,0.9860315281420274
+13719,מנורה מבטחים ביטוח בסיסי למקבלי קצבה (משת),annuitants,medium,low,medium,low,0.9965362430497113
+13720,"מנורה מבטחים ביטוח בע""מ בסיסי למקבלי קצבה (2) (משת)",annuitants,medium,low,medium,low,0.9957314774123948
+6,"כלל חברה לביטוח בע""מ אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,medium,low,medium,low,0.9898471787304025
+20,מגדל-כללי 3 ( עד 65% מניות),bonds_with_equity,medium,high,high,high,0.9937447069318865
+69,"מגדל מסלול אג""ח עד 10% מניות",bonds_with_equity,medium,low,medium,low,0.9891939441709815
+74,"מגדל מסלול אג""ח 25% במניות",bonds_with_equity,medium,low,medium,low,0.8756365667715881
+90,"הראל מסלול אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,medium,low,medium,low,0.9855497466775074
+91,"הראל מסלול אג""ח עד 10% במניות",bonds_with_equity,medium,low,medium,low,0.9567479676046445
+104,"אקסלנס אינווסט אשראי ואג""ח (עד 25% מניות)",bonds_with_equity,medium,low,medium,low,0.9091981383497895
+113,הפניקס-אקסלנס אינווסט תיק מנוהל כללי 1,bonds_with_equity,medium,high,high,high,0.999818284864039
+8568,"מסלול השקעה איילון מסלול אג""ח עד 10% מניות- מנוהל באמצעות פסגות",bonds_with_equity,medium,low,medium,low,0.9791403819771184
+9456,"איילון חברה לביטוח בע""מ אשראי ואג""ח עם מניות (עד 25%)",bonds_with_equity,medium,low,medium,low,0.8732265209153162
+9566,"הראל מסלול אג""ח עד 20% במניות למקבלי קצבה",bonds_with_equity,medium,low,medium,low,0.9825722341141097
+9585,"הפניקס אשראי אג""ח עם מניות (עד 25% מניות)",bonds_with_equity,medium,low,medium,low,0.9774737506866906
+9589,"הפניקס מסלול השקעה מתמחה משולב אג""ח עד 25% מניות למקבלי קצבה",bonds_with_equity,medium,low,medium,low,0.8906696958724711
+11404,"הראל מסלול אג""ח עד 20% במניות למקבלי קצבה",bonds_with_equity,medium,low,medium,low,0.9809871536809253
+13029,"מנורה מבטחים ביטוח בע""מ אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,medium,low,medium,low,0.9897798773274454
+14926,"מגדל מסלול אשראי ואג""ח עם מניות (עד 25% מניות)",bonds_with_equity,medium,low,medium,low,0.9791582429983012
+86,אליהו-כללי,general,medium,low,medium,low,0.8675488857998643
+122,הפניקס-מסלול כללי (גמלא),general,medium,low,medium,low,0.5690932444002383
+133,כלל-חסכון בטוחה תיק מנוהל-מדדי,general,medium,low,medium,low,0.7347820169187124
+146,הכשרה-בסט אינווסט-תמיר פישמן-כללי,general,medium,high,high,high,0.9040565071836459
+9561,הראל מסלול פאסיבי - כללי,general,medium,high,high,high,0.9967567830021044
+14210,הראל מסלול משולב סחיר,general,medium,high,high,high,0.9999406866894107
+14211,הראל מסלול קיימות,general,medium,high,high,high,0.9999989836294358
+14239,מגדל מסלול משולב סחיר,general,medium,high,high,high,0.9982260597297901
+14240,מגדל מסלול עוקב מדדים - גמיש,general,medium,high,high,high,0.9999988100417802
+14246,"כלל חברה לביטוח בע""מ משולב סחיר",general,medium,high,high,high,0.9994235759497577
+14247,"כלל חברה לביטוח בע""מ עוקב מדדים - גמיש",general,medium,high,high,high,0.9999982182717907
+14291,הפניקס עוקב מדדים גמיש,general,medium,high,high,high,0.9971061553951887
+14313,"מנורה מבטחים ביטוח בע""מ משולב סחיר",general,medium,high,high,high,0.9997137184149554
+14386,"מנורה מבטחים ביטוח בע""מ משולב סחיר (משת)",general,medium,high,high,high,0.9997137184149554
+14406,"הכשרה חברה לביטוח בע""מ - עוקב מדדים גמיש",general,medium,low,medium,low,0.981460168348103
+14675,"מנורה מבטחים ביטוח בע""מ קיימות",general,medium,high,high,high,0.9999983043076062
+2251,"איילון חברה לביטוח בע""מ הלכה",halacha,medium,high,high,high,0.9399691148589242
+8573,מסלול השקעה איילון מסלול הלכה - מנוהל באמצעות פסגות,halacha,medium,high,high,high,0.9926977457976096
+9591,הפניקס הלכה למקבלי קצבה,halacha,medium,low,medium,low,0.7845729438476545
+9602,אקסלנס אינווסט הלכה,halacha,medium,low,medium,low,0.88087784550851
+17010,מגדל-קרן ח',legacy_profit_sharing,medium,low,medium,low,0.9422140837636342
+17011,מגדל-קרן ט',legacy_profit_sharing,medium,low,medium,low,0.9270192125063047
+259010,הראל-קרן ח',legacy_profit_sharing,medium,low,medium,low,0.9696888769978832
